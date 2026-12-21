@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy · Cubit</title>
+<meta name="description" content="How the Cubit website and Cubit Uploader handle data.">
+<meta name="theme-color" content="#F4EFE6">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/outfit-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="./" aria-label="Cubit home">
+    <img src="assets/cubit-mark.svg" alt="" width="40" height="40">
+    <span class="word">cubit<span class="dot">.</span></span>
+  </a>
+  <nav aria-label="Site">
+    <a href="./#uploader">Uploader</a>
+    <a href="privacy.html" aria-current="page">Privacy</a>
+  </nav>
+</header>
+
+<main class="doc">
+  <h1>Privacy policy</h1>
+  <p class="date">Effective December 21, 2026</p>
+
+  <div class="summary">
+    <p><strong>In short:</strong> this website collects nothing. Cubit Uploader keeps its Google sign-in on the creator's own computer, uses it only to upload videos to the creator's own YouTube channels, and shares nothing with anyone.</p>
+  </div>
+
+  <h2>Who this policy covers</h2>
+  <p>Cubit is a YouTube channel run by an independent creator. This policy covers this website and Cubit Uploader, the desktop tool the creator uses to upload videos to their own YouTube channels. Cubit Uploader isn't offered to the public. The only person who signs in to it is the creator, with their own Google account.</p>
+
+  <h2>This website</h2>
+  <ul>
+    <li>No cookies, analytics, advertising, forms or tracking scripts.</li>
+    <li>Fonts and images are served from this site, so your browser doesn't contact any other service.</li>
+    <li>The site is hosted by GitHub Pages. GitHub may record technical information, such as your IP address, when you visit, to keep the service secure. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a>.</li>
+  </ul>
+
+  <h2>Cubit Uploader and YouTube API Services</h2>
+  <p>Cubit Uploader uses YouTube API Services. By using it, you agree to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. How Google itself uses data is described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+  <h3>What it accesses</h3>
+  <p>When a channel is connected, Google asks for permission for two things:</p>
+  <ul>
+    <li><strong>Upload YouTube videos</strong> (<code>youtube.upload</code>): to upload the videos the user chooses, with their title, description, tags and thumbnail.</li>
+    <li><strong>View the YouTube account</strong> (<code>youtube.readonly</code>): used only to read the connected channel's ID and name, so the tool can confirm that every upload goes to the right channel. It doesn't read other videos, playlists, comments, subscriptions or watch history.</li>
+  </ul>
+  <p>Cubit Uploader can't edit or delete videos.</p>
+
+  <h3>What it stores, and where</h3>
+  <p>Everything Cubit Uploader stores stays on the computer it runs on:</p>
+  <ul>
+    <li>In a private folder named <code>.youtube-uploader</code> in the user's home folder: the Google sign-in for each connected channel (an OAuth refresh token), and that channel's ID and name.</li>
+    <li>In the tool's own folder: a log of past uploads, with each video's title, link, date and privacy setting.</li>
+  </ul>
+  <p>Cubit Uploader has no server and no database. It sends nothing anywhere except to Google.</p>
+
+  <h3>How the data is used</h3>
+  <p>Only to sign in to Google, upload the videos the user chooses, and confirm the channel. It isn't used for advertising, profiling or anything else, and it is never sold.</p>
+
+  <h3>Sharing</h3>
+  <p>Cubit Uploader doesn't share data with anyone. It communicates only with Google: Google sign-in and the YouTube Data API.</p>
+
+  <h3>Cookies, ads and third parties</h3>
+  <p>Cubit Uploader shows no ads, uses no cookies, contains no third-party code that collects data, and doesn't let third parties store or read information on your device. The only information it stores on your device is listed above.</p>
+
+  <h3>Google API Services User Data Policy</h3>
+  <p>Cubit Uploader's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+  <h3>Removing access and deleting data</h3>
+  <p>The stored sign-in stays on the computer until it's deleted. To remove Cubit Uploader's access at any time:</p>
+  <ul>
+    <li>Revoke it on your <a href="https://security.google.com/settings/security/permissions">Google Account permissions page</a>. After that, the stored sign-in no longer works.</li>
+    <li>Delete the <code>.youtube-uploader</code> folder in your home folder. This removes everything the tool stored.</li>
+  </ul>
+  <p>Uploaded videos live on YouTube and are managed in YouTube Studio, under YouTube's own terms.</p>
+
+  <h2>Children</h2>
+  <p>This website and Cubit Uploader aren't directed at children under 13, and they don't knowingly collect personal information from anyone.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the new version will be posted on this page with a new effective date.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy or about Cubit: <a href="https://github.com/pannisen64-jpg/pannisen64-jpg.github.io/issues">open an issue on GitHub</a>.</p>
+</main>
+
+<footer>
+  <p>© 2026 Cubit · <a href="./">Home</a> · <a href="https://github.com/pannisen64-jpg/pannisen64-jpg.github.io/issues">Contact</a></p>
+</footer>
+</body>
+</html>
